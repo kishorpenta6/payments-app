@@ -1,5 +1,5 @@
 public enum TxnType {
 
 	DEBIT,
-	CREDIT
+	CREDIT,
 }
